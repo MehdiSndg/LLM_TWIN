@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Envs / secrets
+.venv/
+.env
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# ZenML / local state
+.zen/
+
+# OS
+.DS_Store
+Thumbs.db
